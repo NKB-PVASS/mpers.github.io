@@ -1,0 +1,267 @@
+{
+  "generated": "2026-12-01 15:53",
+  "count": 25,
+  "logos": [
+    {
+      "file": "karachaganak.png",
+      "company": "Karachaganak Petroleum (KPO)",
+      "source": "авто-векторизация (апскейл 500px → 1462px)",
+      "size": [
+        1462,
+        1174
+      ],
+      "mode": "RGBA",
+      "upscaled": true
+    },
+    {
+      "file": "ncoc.png",
+      "company": "NCOC — North Caspian Operating Company",
+      "source": "ncoc.kz (SVG)",
+      "size": [
+        800,
+        744
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "tengizchevroil.png",
+      "company": "Tengizchevroil (Тенгизшевройл)",
+      "source": "tengizchevroil.com",
+      "size": [
+        498,
+        501
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "kaztransoil.png",
+      "company": "KazTransOil",
+      "source": "kaztransoil.kz",
+      "size": [
+        831,
+        194
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "petrokz.png",
+      "company": "PetroKZ",
+      "source": "petrokz.kz",
+      "size": [
+        1024,
+        248
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "kazakhoil.png",
+      "company": "Kazakhstan Automotive Oil (KOA, Актобе)",
+      "source": "koa.kz",
+      "size": [
+        154,
+        75
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "embamunaygas.png",
+      "company": "EmbaMunayGas (ЭмбаМунайГаз)",
+      "source": "embamunaygas.kz (SVG)",
+      "size": [
+        1400,
+        380
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "ica.png",
+      "company": "ICA — Intergas Central Asia",
+      "source": "стена партнёров",
+      "size": [
+        500,
+        281
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "kimaga.png",
+      "company": "Kim Aga 1993 (Кім Ага)",
+      "source": "авто-векторизация (апскейл 500px → 1477px)",
+      "size": [
+        1477,
+        1201
+      ],
+      "mode": "RGBA",
+      "upscaled": true
+    },
+    {
+      "file": "sagiz.png",
+      "company": "Sagiz Petroleum Company",
+      "source": "стена партнёров (zhs-spc.kz недоступен)",
+      "size": [
+        600,
+        203
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "turgai.png",
+      "company": "Turgai Petroleum (Тургай Петролеум)",
+      "source": "turgai.kz",
+      "size": [
+        300,
+        72
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "kcp.png",
+      "company": "KCP — Karachaganak…/КПК",
+      "source": "авто-векторизация (апскейл 500px → 1465px)",
+      "size": [
+        1465,
+        949
+      ],
+      "mode": "RGBA",
+      "upscaled": true
+    },
+    {
+      "file": "kazzinc.png",
+      "company": "Kazzinc",
+      "source": "Wikimedia SVG (Kazzinc logo.svg) → рендер 1584px",
+      "size": [
+        1584,
+        792
+      ],
+      "mode": "RGBA",
+      "upscaled": true
+    },
+    {
+      "file": "arcelormittal.png",
+      "company": "ArcelorMittal Temirtau (с 2023 — Qarmet)",
+      "source": "Wikimedia SVG",
+      "size": [
+        576,
+        243
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "kazakhaltyn.png",
+      "company": "Kazakhaltyn (ГМК «Казахалтын»)",
+      "source": "стена партнёров",
+      "size": [
+        500,
+        116
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "kazakhmys.png",
+      "company": "Kazakhmys",
+      "source": "Wikimedia SVG (Kazakhmys logo.svg) → рендер 1600px",
+      "size": [
+        1600,
+        586
+      ],
+      "mode": "RGBA",
+      "upscaled": true
+    },
+    {
+      "file": "kazphosphate.png",
+      "company": "KazPhosphate (ТОО «Казфосфат»)",
+      "source": "авто-векторизация (апскейл 500px → 1465px)",
+      "size": [
+        1465,
+        1345
+      ],
+      "mode": "RGBA",
+      "upscaled": true
+    },
+    {
+      "file": "ssgpo.png",
+      "company": "ССГПО — Соколовско-Сарбайское ГОП (ERG)",
+      "source": "стена партнёров",
+      "size": [
+        600,
+        106
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "kmg.png",
+      "company": "KazMunayGas (ҚазМұнайГаз)",
+      "source": "kmg.kz (SVG)",
+      "size": [
+        1397,
+        205
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "kazchrome.png",
+      "company": "Kazchrome («Казхром»)",
+      "source": "kazchrome.com",
+      "size": [
+        161,
+        67
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "kazminerals.png",
+      "company": "KAZ Minerals",
+      "source": "kazminerals.com (SVG)",
+      "size": [
+        540,
+        193
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "shield.png",
+      "company": "Партнёр со щитом (эмблема с қошқар мүйіз)",
+      "source": "авто-векторизация (апскейл 500px → 834px, артефакт удалён)",
+      "size": [
+        834,
+        1527
+      ],
+      "mode": "RGBA",
+      "upscaled": true
+    },
+    {
+      "file": "enrc.png",
+      "company": "ENRC / ERG (Eurasian Resources Group)",
+      "source": "erg.kz (SVG)",
+      "size": [
+        700,
+        539
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "lukoil.png",
+      "company": "LUKOIL Kazakhstan",
+      "source": "Wikimedia SVG (Lukoil company logo.svg) → рендер 1600px",
+      "size": [
+        1600,
+        324
+      ],
+      "mode": "RGBA",
+      "upscaled": true
+    },
+    {
+      "file": "cnpc.png",
+      "company": "CNPC — Китайская национальная нефтегазовая корпорация",
+      "source": "авто-векторизация (апскейл 215px → 1496px)",
+      "size": [
+        1496,
+        414
+      ],
+      "mode": "RGBA",
+      "upscaled": true
+    }
+  ],
+  "missing": [],
+  "unlisted": []
+}
